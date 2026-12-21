@@ -1,0 +1,88 @@
+<html>
+<head>
+<title>{$mybb->settings['bbname']}</title>
+{$headerinclude}
+<script type="text/javascript">
+<!--
+	lang.no_new_posts = "{$lang->no_new_posts}";
+	lang.click_mark_read = "{$lang->click_mark_read}";
+// -->
+</script>
+</head>
+<body>
+{$header}
+<div class="bc-hero" id="bc-hero">
+	<div class="bc-greet">
+		<div class="bc-santa" aria-hidden="true">
+			<svg class="bc-arm" viewBox="100 40 100 130" aria-hidden="true" focusable="false">
+				<path d="M112 162Q142 160 164 134" fill="none" stroke="#a81c22" stroke-width="32" stroke-linecap="round"/>
+				<g class="bc-fore">
+					<path d="M164 134L166 98" fill="none" stroke="#a81c22" stroke-width="30" stroke-linecap="round"/><path d="M164 134L166 98" fill="none" stroke="#de292c" stroke-width="26" stroke-linecap="round"/>
+					<path d="M153 92V77C146 77 140 72 140 65C141 59 148 59 150 64Q151 68 153 68C153 56 158 50 167 50C177 50 182 58 182 70L181 92Z" fill="#de292c" stroke="#7d1016" stroke-width="2.2" stroke-linejoin="round"/>
+					<rect x="149" y="87" width="36" height="14" rx="7" fill="#fbfbfb" stroke="#d9dde4"/>
+				</g>
+				<path d="M112 162Q142 160 164 134" fill="none" stroke="#de292c" stroke-width="28" stroke-linecap="round"/>
+			</svg>
+			<img src="{$theme['imgdir']}/beyondchristmas/santa-peek.svg" alt="" />
+		</div>
+		<div class="bc-card">
+			<p class="bc-hand" data-words="Pull up a chair by the fire|Warm wishes from all of us|Have a merry and bright one">Pull up a chair by the fire</p>
+			<h1 class="bc-headline">{$mybb->settings['bbname']}</h1>
+			<p class="bc-sub" data-member="Welcome back, " data-guest="Anyone can read along. Members can post.">Welcome</p>
+			<p class="bc-actions">
+				<a class="bc-btn bc-cream" href="{$mybb->settings['bburl']}/search.php?action=getdaily">{$lang->welcome_todaysposts}</a>
+				<a class="bc-btn bc-cream bc-guest" href="{$mybb->settings['bburl']}/member.php?action=register" hidden="hidden">Register</a>
+				<a class="bc-btn bc-ghost" href="#bc-forums">Explore the forums</a>
+			</p>
+			<ul class="bc-tags" hidden="hidden"></ul>
+			<span class="bc-mitt" aria-hidden="true"></span>
+		</div>
+	</div>
+	<div class="bc-window">
+		<div class="bc-view" aria-hidden="true">
+			<div class="bc-firs"></div>
+			<img class="bc-sleigh" src="{$theme['imgdir']}/beyondchristmas/sleigh.svg" alt="" />
+			<div class="bc-ground"></div>
+			<div class="bc-tree"><img src="{$theme['imgdir']}/beyondchristmas/tree.png" alt="" /><i></i><i></i></div>
+		</div>
+		<div class="bc-count" hidden="hidden" data-lead="Until Christmas" data-merry="Merry Christmas!" data-newyear="Happy New Year!">
+			<p class="bc-count-title"></p>
+			<ol role="timer" aria-live="off">
+				<li><b data-unit="d">0</b><span>days</span></li>
+				<li><b data-unit="h">0</b><span>hours</span></li>
+				<li><b data-unit="m">0</b><span>min</span></li>
+				<li><b data-unit="s">0</b><span>sec</span></li>
+			</ol>
+		</div>
+		<ul class="bc-gifts">
+			<li><a href="{$mybb->settings['bburl']}/search.php?action=getdaily"><span></span><em></em></a></li>
+			<li><a href="{$mybb->settings['bburl']}/search.php?action=getdaily"><span></span><em></em></a></li>
+			<li><a href="{$mybb->settings['bburl']}/search.php?action=getdaily"><span></span><em></em></a></li>
+		</ul>
+	</div>
+</div>
+<a id="bc-forums" name="bc-forums"></a>
+<div class="bc-find" hidden="hidden" data-none="No forum matches that.">
+	<input type="search" class="textbox" placeholder="Find a forum" aria-label="Find a forum" autocomplete="off" />
+	<p class="bc-none" hidden="hidden"></p>
+</div>
+{$forums}
+{$boardstats}
+
+<dl class="forum_legend smalltext">
+	<dt><span class="forum_status forum_on" title="{$lang->new_posts}"></span></dt>
+	<dd>{$lang->new_posts}</dd>
+
+	<dt><span class="forum_status forum_off" title="{$lang->no_new_posts}"></span></dt>
+	<dd>{$lang->no_new_posts}</dd>
+
+	<dt><span class="forum_status forum_offclose" title="{$lang->forum_closed}"></span></dt>
+	<dd>{$lang->forum_closed}</dd>
+
+	<dt><span class="forum_status forum_offlink" title="{$lang->forum_redirect}"></span></dt>
+	<dd>{$lang->forum_redirect}</dd>
+</dl>
+<br class="clear" />
+{$footer}
+</body>
+</html>

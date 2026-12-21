@@ -1,0 +1,39 @@
+<div id="container">
+		<a name="top" id="top"></a>
+		<a href="#content" class="bc-skip">Skip to content</a>
+		<div id="header">
+			<div id="logo">
+				<div class="wrapper bc-barin">
+					<a href="{$mybb->settings['bburl']}/index.php" class="bc-brand"><span class="bc-hat" aria-hidden="true"><i></i></span><span>{$mybb->settings['bbname']}</span></a>
+					<ul class="menu top_links">
+						{$menu_portal}
+						{$menu_search}
+						{$menu_memberlist}
+						{$menu_calendar}
+						<li><a href="{$mybb->settings['bburl']}/misc.php?action=help" class="help">{$lang->toplinks_help}</a></li>
+					</ul>
+					<button type="button" class="bc-snow-toggle" aria-pressed="true" title="Snow" hidden="hidden"><span aria-hidden="true">&#10052;</span></button>
+					<button type="button" class="bc-snow-toggle bc-dark-toggle" aria-pressed="false" title="Dark mode" hidden="hidden"><span aria-hidden="true">&#9790;</span></button>
+				</div>
+			</div>
+			<div class="bc-lights" aria-hidden="true"></div>
+			<div id="panel">
+				<div class="upper">
+					<div class="wrapper">
+						{$quicksearch}
+						{$welcomeblock}
+					<!-- </div> in header_welcomeblock_member and header_welcomeblock_guest -->
+				<!-- </div> in header_welcomeblock_member and header_welcomeblock_guest -->
+			</div>
+		</div>
+		<div id="content">
+			<div class="wrapper">
+				{$pm_notice}
+				{$remote_avatar_notice}
+				{$bannedwarning}
+				{$bbclosedwarning}
+				{$modnotice}
+				{$pending_joinrequests}
+				{$awaitingusers}
+				<navigation>
+				<br />

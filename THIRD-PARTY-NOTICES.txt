@@ -1,0 +1,32 @@
+Third-party work shipped with Beyond Christmas for MyBB
+========================================================
+
+1. Illustrations from Openclipart, released to the public domain (CC0 1.0).
+   https://creativecommons.org/publicdomain/zero/1.0/
+   Upload/images/beyondchristmas/santa-peek.svg
+                             head and face from https://openclipart.org/detail/308933,
+                             with shoulders, beard and eyelids drawn for this theme
+   Upload/images/beyondchristmas/sleigh.svg   https://openclipart.org/detail/312117
+   Upload/images/beyondchristmas/tree.png     https://openclipart.org/detail/325866 (presents cropped off)
+   Upload/images/beyondchristmas/snowman.svg  https://openclipart.org/detail/189339
+
+2. Rubik font  (Upload/images/beyondchristmas/fonts/rubik-*.woff2)
+   Copyright 2015 The Rubik Project Authors. SIL Open Font License 1.1,
+   see Upload/images/beyondchristmas/fonts/OFL-rubik.txt
+
+3. Titan One font  (Upload/images/beyondchristmas/fonts/titan-one-*.woff2)
+   Copyright (c) 2011 Rodrigo Fuenzalida. SIL Open Font License 1.1,
+   see Upload/images/beyondchristmas/fonts/OFL-titan-one.txt
+
+4. Caveat font  (Upload/images/beyondchristmas/fonts/caveat-*.woff2)
+   Copyright 2014 The Caveat Project Authors. SIL Open Font License 1.1,
+   see Upload/images/beyondchristmas/fonts/OFL-caveat.txt
+
+   Font files from Fontsource: https://fontsource.org
+
+5. MyBB default stylesheets and templates, copyright (c) MyBB Group.
+   https://mybb.com
+
+The garland and its lights, snow caps, felt texture, holly, hats, mittens, baubles, bows, sparkles,
+far-off firs and snowy edge (other files in Upload/images/beyondchristmas), the scripts and
+the stylesheet were made for this theme by Beyondchat Team.
