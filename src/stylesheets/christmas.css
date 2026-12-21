@@ -230,10 +230,10 @@ table.bc-cat:nth-of-type(even) > thead > tr > .thead { background-color: var(--s
 .bc-cat td:nth-child(3).trow1, .bc-cat td:nth-child(3).trow2, .bc-cat td:nth-child(4).trow1, .bc-cat td:nth-child(4).trow2 { width: 84px; color: var(--link); font: 400 20px/1.15 "Titan One", sans-serif; }
 .bc-cat td:last-child.trow1, .bc-cat td:last-child.trow2 { width: 250px; padding-left: 18px; border-left: 2px dashed var(--line); text-align: left; white-space: normal; }
 .bc-cat td:last-child .smalltext { display: block; font-size: 13px; line-height: 1.45; color: var(--soft); }
-.bc-cat td:last-child .smalltext > a { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 220px; }
-.bc-cat td:last-child .smalltext > a strong { color: var(--link); font-size: 14px; font-weight: 600; }
+.bc-cat td:last-child .smalltext > a:first-child { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 220px; }
+.bc-cat td:last-child .smalltext > a:first-child strong { color: var(--link); font-size: 14px; font-weight: 600; }
 .bc-cat .bc-last > br:first-of-type { display: none; }
-.bc-cat .bc-last > a { margin-bottom: 2px; }
+.bc-cat .bc-last > a:first-child { margin-bottom: 2px; }
 
 /* baubles stand in for the forum lights: red for news, silver for read */
 #container .forum_status { display: block; width: 38px; height: 44px; margin: 0 auto; background: url(images/beyondchristmas/ball-read.svg) no-repeat center / contain; transform-origin: 50% 0; }

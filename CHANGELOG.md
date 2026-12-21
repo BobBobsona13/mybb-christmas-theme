@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.b10
+
+- Last post on the forum list keeps "by" and the username on one line.
+
 ## 1.3.b9
 
 - Dark mode is now a starry night: midnight sky, twinkling stars, a soft aurora, a crescent moon and the odd shooting star.
