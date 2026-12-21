@@ -69,7 +69,13 @@ if ($zipArg !== false) {
 	$zip->open($out, ZipArchive::CREATE);
 	$zip->addFile($dist . '/theme.xml', 'theme.xml');
 	foreach (array('README.md', 'CHANGELOG.md', 'LICENSE.txt', 'THIRD-PARTY-NOTICES.txt') as $doc) {
-		if (is_file($root . '/' . $doc)) { $zip->addFile($root . '/' . $doc, $doc); }
+		if (!is_file($root . '/' . $doc)) { continue; }
+		if ($doc === 'README.md') {
+			/* the screenshots stay on the repo page, not in the zip */
+			$zip->addFromString($doc, preg_replace('/<!-- screenshots -->.*?<!-- \/screenshots -->\R\R?/s', '', file_get_contents($root . '/' . $doc)));
+		} else {
+			$zip->addFile($root . '/' . $doc, $doc);
+		}
 	}
 	$it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($src . '/Upload', FilesystemIterator::SKIP_DOTS));
 	$base = str_replace('\\', '/', $src) . '/';
